@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Submitted (Demo)</h1>
+<ul class="list">
+  <li><strong>Username:</strong> {{ data.username }}</li>
+  <li><strong>Password (masked):</strong> {{ data.password_masked }}</li>
+  <li><strong>API key last 4:</strong> {{ data.api_key_last4 }}</li>
+  <li><strong>IP address:</strong> {{ data.ip_address }}</li>
+</ul>
+<a class="btn" href="{{ url_for('index') }}">Back</a>
+{% endblock %}
